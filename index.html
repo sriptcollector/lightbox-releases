@@ -38,6 +38,7 @@
   <p class="sub">Every line below is in the beta you download.</p>
   <div class="grid">
     <article><h3>Autopilot</h3><p>Lightbox answers safe requests for you and asks only about real decisions. It still asks before it sends something to other people, deletes, posts in public or takes over your screen. Prefer to approve each step? Switch to Ask first, Accept edits or Plan first.</p></article>
+    <article><h3>Works until it scores 9/10</h3><p>Pick a scorecard: design, words or code, one made from your own rules, or your own in plain words. A separate grader scores each finished task. In Autopilot, Lightbox sends the fixes back until it scores 9 out of 10, up to 3 rounds. Grading uses your Claude plan.</p></article>
     <article><h3>Proof after every task</h3><p>When a task edits files, Lightbox runs the checks your project already has, scans the changes for keys and passwords, and confirms the files Claude said it edited exist. It never runs a deploy or a publish. If your project has no tests, it says "not proven" instead of guessing.</p></article>
     <article><h3>Page check</h3><p>For a web project, Lightbox opens the page in a hidden window and tells you if it fails to load, shows errors or comes up blank, with a screenshot.</p></article>
     <article><h3>Undo for every task</h3><p>Lightbox records a restore point before a task starts. Undo puts back only the files that task changed, and only if you have not changed them since. Files it replaces are moved aside, not deleted.</p></article>
@@ -45,6 +46,11 @@
     <article><h3>Cost and limits</h3><p>Each task shows an estimated cost. Set a spending cap and Lightbox stops new work at the cap. If your Claude plan hits its limit, you see when it resets.</p></article>
     <article><h3>Live preview</h3><p>Building a web page or app? Lightbox starts its dev server and shows the page beside the chat.</p></article>
     <article><h3>Memory of your rules</h3><p>Lightbox reads your own Claude Code sessions, learns the rules you keep repeating, and gives them to every new task. You can read and edit them as plain Markdown notes.</p></article>
+    <article><h3>Ship it</h3><p>For a website, one tap puts it on a staging address with Vercel, Netlify or Cloudflare and checks it at desktop and phone size. It goes live only after you confirm. Lightbox never buys anything for you.</p></article>
+    <article><h3>Watched overnight</h3><p>Lightbox checks your live site each night. If something broke, it fixes it in a copy, proves the fix, and waits for you to keep it or undo it.</p></article>
+    <article><h3>Many agents at once</h3><p>A big job is split into parts that run at the same time, each in its own copy of your project. Then they are merged and checked as one result.</p></article>
+    <article><h3>From your phone</h3><p>Turn it on, scan a code once, and see your tasks and answer Claude's questions from your phone on the same Wi-Fi.</p></article>
+    <article><h3>Bring your rules</h3><p>Lightbox finds the rules you already wrote for Claude Code, Cursor, Codex and others and brings them in with one tap. You approve each rule it learns.</p></article>
     <article><h3>Codex, if you have it</h3><p>If you already use Codex, Lightbox can run a task with it too, using your own sign-in in Codex. It is optional.</p></article>
   </div>
 </section>
@@ -63,14 +69,14 @@
 
 <section class="wrap" id="privacy">
   <h2>Privacy</h2>
-  <p class="sub">Your notes and code stay on your computer. Lightbox has no server of its own. If you turn on Google sign-in and sync, your notes are copied only to a hidden folder in your own Google Drive that only Lightbox can see; it cannot read your other files. Claude Code still sends your prompts to Anthropic, as it always does.</p>
+  <p class="sub">Your notes and code stay on your computer. Lightbox has no server of its own. Phone access, when you turn it on, runs on your computer and answers only on your own network. If you turn on Google sign-in and sync, your notes are copied only to a hidden folder in your own Google Drive that only Lightbox can see; it cannot read your other files. Claude Code still sends your prompts to Anthropic, as it always does.</p>
 </section>
 
 <section class="wrap" id="faq">
   <h2>Questions</h2>
   <details><summary>Does it cost anything?</summary><p>The beta is free. The work runs on your own Claude plan, which you pay Anthropic for.</p></details>
   <details><summary>Do I need to know how to code?</summary><p>You need to be comfortable asking Claude Code for work in a project folder. Lightbox shows the answer, the proof and an undo, so you can see what changed.</p></details>
-  <details><summary>Why does my computer warn me?</summary><p>The beta is not signed yet. Signing certificates cost money and we are buying them after beta testing. The steps above get you past the warning.</p></details>
+  <details><summary>Why does my computer warn me?</summary><p>The beta is not signed with a paid certificate yet, so Windows and macOS ask you to confirm once. The steps above get you past the warning.</p></details>
   <details><summary>Something broke. Where do I say so?</summary><p>Use the contact details on <a href="https://westwardconsulting.ai">westwardconsulting.ai</a> and say what you clicked and what you saw.</p></details>
 </section>
 
