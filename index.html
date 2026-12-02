@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lightbox: Claude Code that proves its work</title>
+<meta name="description" content="Lightbox is a desktop app for your own Claude Code. It checks the work with tests, lets you undo any task, and shows what it costs. Beta for Windows and Mac.">
+<meta property="og:title" content="Lightbox: Claude Code that proves its work">
+<meta property="og:description" content="A desktop app for your own Claude Code plan. Autopilot, proof after every task, undo, live preview. Beta for Windows and Mac.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="wrap top">
+  <a class="brand" href="./"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="currentColor"/><circle cx="16" cy="16" r="5" fill="var(--bg)"/></svg><b>Lightbox</b></a>
+  <span class="by">by <a href="https://westwardconsulting.ai">Westward</a></span>
+  <nav aria-label="Page"><a href="#features">What it does</a><a href="#install">First open</a><a href="#privacy">Privacy</a><a href="#faq">Questions</a></nav>
+</header>
+
+<main>
+<section class="wrap hero">
+  <p class="tag">Beta for Windows and Mac</p>
+  <h1>Claude Code in a desktop app that checks its own work</h1>
+  <p class="lede">Lightbox runs on your own Claude plan. It runs your tests when a task ends, keeps an undo for every task, and shows what each task cost.</p>
+  <div id="dl" class="dl" data-os="win">
+    <a id="dlMain" class="btn" href="https://github.com/sriptcollector/lightbox-releases/releases/latest/download/Lightbox-Setup.exe">Download for Windows</a>
+    <p id="dlNote" class="note">Windows 10 or 11, 64-bit. Free beta.</p>
+    <p id="dlOther" class="other">
+      <a data-k="win" href="https://github.com/sriptcollector/lightbox-releases/releases/latest/download/Lightbox-Setup.exe">Windows</a>
+      <a data-k="arm" href="https://github.com/sriptcollector/lightbox-releases/releases/latest/download/Lightbox-mac-arm64.dmg">Mac, Apple Silicon</a>
+      <a data-k="intel" href="https://github.com/sriptcollector/lightbox-releases/releases/latest/download/Lightbox-mac-x64.dmg">Mac, Intel</a>
+    </p>
+  </div>
+  <p class="need"><b>You need a Claude plan.</b> Lightbox does not include one. It uses the Claude Code on your computer and installs it for you if it is missing.</p>
+  <p class="need">The installer is not signed yet, so Windows and macOS will warn you. <a href="#install">Here are the two clicks</a>.</p>
+</section>
+
+<section class="wrap" id="features">
+  <h2>What you get</h2>
+  <p class="sub">Every line below is in the beta you download.</p>
+  <div class="grid">
+    <article><h3>Autopilot</h3><p>Lightbox answers safe requests for you and asks only about real decisions. It still asks before it sends something to other people, deletes, posts in public or takes over your screen. Prefer to approve each step? Switch to Ask first, Accept edits or Plan first.</p></article>
+    <article><h3>Proof after every task</h3><p>When a task edits files, Lightbox runs the checks your project already has, scans the changes for keys and passwords, and confirms the files Claude said it edited exist. It never runs a deploy or a publish. If your project has no tests, it says "not proven" instead of guessing.</p></article>
+    <article><h3>Page check</h3><p>For a web project, Lightbox opens the page in a hidden window and tells you if it fails to load, shows errors or comes up blank, with a screenshot.</p></article>
+    <article><h3>Undo for every task</h3><p>Lightbox records a restore point before a task starts. Undo puts back only the files that task changed, and only if you have not changed them since. Files it replaces are moved aside, not deleted.</p></article>
+    <article><h3>Model picker</h3><p>Lightbox suggests a model for each task, Haiku, Sonnet or Opus, using plain rules. You can pick another, and you can ask for a stronger one mid-task. It learns only from your own results.</p></article>
+    <article><h3>Cost and limits</h3><p>Each task shows an estimated cost. Set a spending cap and Lightbox stops new work at the cap. If your Claude plan hits its limit, you see when it resets.</p></article>
+    <article><h3>Live preview</h3><p>Building a web page or app? Lightbox starts its dev server and shows the page beside the chat.</p></article>
+    <article><h3>Memory of your rules</h3><p>Lightbox reads your own Claude Code sessions, learns the rules you keep repeating, and gives them to every new task. You can read and edit them as plain Markdown notes.</p></article>
+    <article><h3>Codex, if you have it</h3><p>If you already use Codex, Lightbox can run a task with it too, using your own sign-in in Codex. It is optional.</p></article>
+  </div>
+</section>
+
+<section class="wrap" id="install">
+  <h2>Opening it the first time</h2>
+  <p class="sub">The beta is not signed with a paid certificate yet, so your computer asks you to confirm. This happens once.</p>
+  <div class="two">
+    <div><h3>Windows</h3>
+      <ol><li>Open <b>Lightbox-Setup.exe</b>.</li><li>If a blue box says "Windows protected your PC", click <b>More info</b>.</li><li>Click <b>Run anyway</b>.</li><li>Lightbox installs and opens.</li></ol></div>
+    <div><h3>Mac</h3>
+      <ol><li>Open the .dmg and drag Lightbox to Applications.</li><li>In Applications, <b>right-click</b> Lightbox and choose <b>Open</b>, then <b>Open</b> again.</li><li>Still blocked? Open <b>System Settings</b>, then <b>Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>.</li></ol>
+      <p class="small">Not sure which Mac you have? Apple menu, then About This Mac. If the chip says "Apple M", pick Apple Silicon. If it says Intel, pick Intel.</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="privacy">
+  <h2>Privacy</h2>
+  <p class="sub">Your notes and code stay on your computer. Lightbox has no server of its own. If you turn on Google sign-in and sync, your notes are copied only to a hidden folder in your own Google Drive that only Lightbox can see; it cannot read your other files. Claude Code still sends your prompts to Anthropic, as it always does.</p>
+</section>
+
+<section class="wrap" id="faq">
+  <h2>Questions</h2>
+  <details><summary>Does it cost anything?</summary><p>The beta is free. The work runs on your own Claude plan, which you pay Anthropic for.</p></details>
+  <details><summary>Do I need to know how to code?</summary><p>You need to be comfortable asking Claude Code for work in a project folder. Lightbox shows the answer, the proof and an undo, so you can see what changed.</p></details>
+  <details><summary>Why does my computer warn me?</summary><p>The beta is not signed yet. Signing certificates cost money and we are buying them after beta testing. The steps above get you past the warning.</p></details>
+  <details><summary>Something broke. Where do I say so?</summary><p>Use the contact details on <a href="https://westwardconsulting.ai">westwardconsulting.ai</a> and say what you clicked and what you saw.</p></details>
+</section>
+
+<section class="wrap final">
+  <h2>Try the beta</h2>
+  <p class="sub">Claude Code that shows its proof and keeps an undo. Free while in beta.</p>
+  <p><a id="dlMain2" class="btn" href="https://github.com/sriptcollector/lightbox-releases/releases/latest/download/Lightbox-Setup.exe">Download for Windows</a></p>
+</section>
+</main>
+
+<footer class="wrap foot">Lightbox is made by <a href="https://westwardconsulting.ai">Westward</a>. Beta software, provided as is. Claude is a trademark of Anthropic; Lightbox is not made by Anthropic.</footer>
+<script src="app.js"></script>
+</body></html>
